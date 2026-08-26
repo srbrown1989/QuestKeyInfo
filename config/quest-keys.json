@@ -1,0 +1,684 @@
+[
+  {
+    "quest": "Audiophile",
+    "questId": "639135bbc115f907b14700a6",
+    "keys": [
+      {
+        "id": "63a39e1d234195315d4020bd",
+        "name": "Primorsky 46-48 skybridge key"
+      }
+    ]
+  },
+  {
+    "quest": "Background Check",
+    "questId": "5936da9e86f7742d65037edf",
+    "keys": [
+      {
+        "id": "5937ee6486f77408994ba448",
+        "name": "Machinery key"
+      }
+    ]
+  },
+  {
+    "quest": "Bad Rep Evidence",
+    "questId": "5967530a86f77462ba22226b",
+    "keys": [
+      {
+        "id": "5448ba0b4bdc2d02308b456c",
+        "name": "Factory emergency exit key"
+      },
+      {
+        "id": "5938144586f77473c2087145",
+        "name": "Portable bunkhouse key"
+      }
+    ]
+  },
+  {
+    "quest": "Ballet Lover",
+    "questId": "639135a7e705511c8a4a1b78",
+    "keys": [
+      {
+        "id": "63a39e1d234195315d4020bd",
+        "name": "Primorsky 46-48 skybridge key"
+      }
+    ]
+  },
+  {
+    "quest": "Beyond the Red Meat - Part 1",
+    "questId": "64f5e20652fc01298e2c61e3",
+    "keys": [
+      {
+        "id": "64ccc1fe088064307e14a6f7",
+        "name": "Beluga restaurant director key"
+      }
+    ]
+  },
+  {
+    "quest": "Beyond the Red Meat - Part 2",
+    "questId": "64f6aafd67e11a7c6206e0d0",
+    "keys": [
+      {
+        "id": "64ccc206793ca11c8f450a38",
+        "name": "TerraGroup meeting room key"
+      }
+    ]
+  },
+  {
+    "quest": "Broadcast - Part 1",
+    "questId": "626bd75e47ea7f506e5493c5",
+    "keys": [
+      {
+        "id": "62987da96188c076bc0d8c51",
+        "name": "Operating room key"
+      }
+    ]
+  },
+  {
+    "quest": "Broadcast - Part 4",
+    "questId": "6391372c8ba6894d155e77d7",
+    "keys": [
+      {
+        "id": "63a3a93f8a56922e82001f5d",
+        "name": "Abandoned factory marked key"
+      }
+    ]
+  },
+  {
+    "quest": "Broadcast - Part 5",
+    "questId": "64ee99639878a0569d6ec8c9",
+    "keys": [
+      {
+        "id": "64ccc25f95763a1ae376e447",
+        "name": "Mysterious room marked key"
+      }
+    ]
+  },
+  {
+    "quest": "Cargo X - Part 1",
+    "questId": "5a27bb1e86f7741f27621b7e",
+    "keys": [
+      {
+        "id": "5a145d4786f7744cbb6f4a12",
+        "name": "Health Resort east wing room 306 key"
+      },
+      {
+        "id": "5a145d7b86f7744cbb6f4a13",
+        "name": "Health Resort east wing room 308 key"
+      }
+    ]
+  },
+  {
+    "quest": "Chemical - Part 1",
+    "questId": "5979f9ba86f7740f6c3fe9f2",
+    "keys": [
+      {
+        "id": "5780cfa52459777dfb276eb1",
+        "name": "Dorm room 220 key"
+      }
+    ]
+  },
+  {
+    "quest": "Chemical - Part 2",
+    "questId": "597a0b2986f77426d66c0633",
+    "keys": [
+      {
+        "id": "5780cfa52459777dfb276eb1",
+        "name": "Dorm room 220 key"
+      }
+    ]
+  },
+  {
+    "quest": "Chemistry Closet",
+    "questId": "5f04886a3937dc337a6b8238",
+    "keys": [
+      {
+        "id": "5eff09cd30a7dc22fd1ddfed",
+        "name": "Health Resort office key with a blue tape"
+      }
+    ]
+  },
+  {
+    "quest": "Colleagues - Part 2",
+    "questId": "5edaba7c0c502106f869bc02",
+    "keys": [
+      {
+        "id": "5a0eb6ac86f7743124037a28",
+        "name": "Cottage back door key"
+      }
+    ]
+  },
+  {
+    "quest": "Colleagues - Part 3",
+    "questId": "5edac34d0bb72a50635c2bfa",
+    "keys": [
+      {
+        "id": "5c94bbff86f7747ee735c08f",
+        "name": "TerraGroup Labs access keycard"
+      }
+    ]
+  },
+  {
+    "quest": "Database - Part 2",
+    "questId": "5ae4493d86f7744b8e15aa8f",
+    "keys": [
+      {
+        "id": "5ad5cfbd86f7742c825d6104",
+        "name": "OLI logistics department office key"
+      }
+    ]
+  },
+  {
+    "quest": "Debtor",
+    "questId": "639dbaf17c898a131e1cffff",
+    "keys": [
+      {
+        "id": "63a39f18c2d53c2c6839c1d3",
+        "name": "Pinewood hotel room 206 key"
+      }
+    ]
+  },
+  {
+    "quest": "Delivery From the Past",
+    "questId": "59674eb386f774539f14813a",
+    "keys": [
+      {
+        "id": "5780d0532459777a5108b9a2",
+        "name": "Tarcone Director's office key"
+      }
+    ]
+  },
+  {
+    "quest": "Developer's Secrets - Part 1",
+    "questId": "65733403eefc2c312a759ddb",
+    "keys": [
+      {
+        "id": "6582dbe43a2e5248357dbe9a",
+        "name": "\"Negotiation\" room key"
+      }
+    ]
+  },
+  {
+    "quest": "Developer's Secrets - Part 2",
+    "questId": "6573382e557ff128bf3da536",
+    "keys": [
+      {
+        "id": "6582dbf0b8d7830efc45016f",
+        "name": "Relaxation room key"
+      }
+    ]
+  },
+  {
+    "quest": "Disease History",
+    "questId": "60896e28e4a85c72ef3fa301",
+    "keys": [
+      {
+        "id": "5d947d4e86f774447b415895",
+        "name": "RB-KSM key"
+      },
+      {
+        "id": "5d947d3886f774447b415893",
+        "name": "RB-SMP key"
+      }
+    ]
+  },
+  {
+    "quest": "Dragnet",
+    "questId": "669fa3a08b4a64b332041ff7",
+    "keys": [
+      {
+        "id": "66acd6702b17692df20144c0",
+        "name": "TerraGroup storage room keycard"
+      }
+    ]
+  },
+  {
+    "quest": "Farming - Part 3",
+    "questId": "5ac3462b86f7741d6118b983",
+    "keys": [
+      {
+        "id": "5780d0532459777a5108b9a2",
+        "name": "Tarcone Director's office key"
+      }
+    ]
+  },
+  {
+    "quest": "Fishing Place",
+    "questId": "5d25e4b786f77408251c4bfc",
+    "keys": [
+      {
+        "id": "5c94bbff86f7747ee735c08f",
+        "name": "TerraGroup Labs access keycard"
+      }
+    ]
+  },
+  {
+    "quest": "Following the Bread Crumbs",
+    "questId": "639670029113f06a7c3b2377",
+    "keys": [
+      {
+        "id": "5c1d0f4986f7744bb01837fa",
+        "name": "TerraGroup Labs keycard (Black)"
+      },
+      {
+        "id": "5c1e2a1e86f77431ea0ea84c",
+        "name": "TerraGroup Labs manager's office room key"
+      },
+      {
+        "id": "5c1e2d1f86f77431e9280bee",
+        "name": "TerraGroup Labs weapon testing area key"
+      }
+    ]
+  },
+  {
+    "quest": "Golden Swag",
+    "questId": "5979eee086f774311955e614",
+    "keys": [
+      {
+        "id": "593aa4be86f77457f56379f8",
+        "name": "Dorm room 303 key"
+      },
+      {
+        "id": "5913611c86f77479e0084092",
+        "name": "Trailer park portable cabin key"
+      }
+    ]
+  },
+  {
+    "quest": "Health Care Privacy - Part 2",
+    "questId": "5a68663e86f774501078f78a",
+    "keys": [
+      {
+        "id": "5a13f46386f7741dd7384b04",
+        "name": "Health Resort west wing room 306 key"
+      }
+    ]
+  },
+  {
+    "quest": "Hidden Layer",
+    "questId": "67a096577e86e067eb045733",
+    "keys": [
+      {
+        "id": "679b9716597ba2ed120c3d3f",
+        "name": "Knossos LLC facility key"
+      }
+    ]
+  },
+  {
+    "quest": "House Arrest - Part 1",
+    "questId": "639135c3744e452011470807",
+    "keys": [
+      {
+        "id": "63a39f6e64283b5e9c56b289",
+        "name": "Iron gate key"
+      }
+    ]
+  },
+  {
+    "quest": "House Arrest - Part 2",
+    "questId": "639135cd8ba6894d155e77cb",
+    "keys": [
+      {
+        "id": "63a39fc0af870e651d58e6ae",
+        "name": "Chekannaya 15 apartment key"
+      }
+    ]
+  },
+  {
+    "quest": "Ice Cream Cones",
+    "questId": "59675d6c86f7740a842fc482",
+    "keys": [
+      {
+        "id": "591afe0186f77431bd616a11",
+        "name": "ZB-014 key"
+      }
+    ]
+  },
+  {
+    "quest": "Inventory Check",
+    "questId": "608974af4b05530f55550c21",
+    "keys": [
+      {
+        "id": "5d80c6c586f77440351beef1",
+        "name": "RB-OB key"
+      },
+      {
+        "id": "5d80ccac86f77470841ff452",
+        "name": "RB-ORB1 key"
+      },
+      {
+        "id": "5d80ccdd86f77474f7575e02",
+        "name": "RB-ORB2 key"
+      },
+      {
+        "id": "5d80cd1a86f77402aa362f42",
+        "name": "RB-ORB3 key"
+      }
+    ]
+  },
+  {
+    "quest": "Keeper's Word",
+    "questId": "67a09761e720611a6a01f288",
+    "keys": [
+      {
+        "id": "679bab714e9ca6b3d80586b4",
+        "name": "Corpse room key"
+      }
+    ]
+  },
+  {
+    "quest": "Lend-Lease - Part 1",
+    "questId": "5b4794cb86f774598100d5d4",
+    "keys": [
+      {
+        "id": "5a145d4786f7744cbb6f4a12",
+        "name": "Health Resort east wing room 306 key"
+      },
+      {
+        "id": "5a145d7b86f7744cbb6f4a13",
+        "name": "Health Resort east wing room 308 key"
+      },
+      {
+        "id": "5a0ee30786f774023b6ee08f",
+        "name": "Health Resort west wing room 216 key"
+      }
+    ]
+  },
+  {
+    "quest": "Missing Informant",
+    "questId": "63966fbeea19ac7ed845db2e",
+    "keys": [
+      {
+        "id": "6398fd8ad3de3849057f5128",
+        "name": "Backup hideout key"
+      }
+    ]
+  },
+  {
+    "quest": "Offensive Reconnaissance",
+    "questId": "67a0970744893b9f3f0d9b68",
+    "keys": [
+      {
+        "id": "679b9716597ba2ed120c3d3f",
+        "name": "Knossos LLC facility key"
+      }
+    ]
+  },
+  {
+    "quest": "Operation Aquarius - Part 1",
+    "questId": "59689fbd86f7740d137ebfc4",
+    "keys": [
+      {
+        "id": "5938603e86f77435642354f4",
+        "name": "Dorm room 206 key"
+      }
+    ]
+  },
+  {
+    "quest": "Pets Won't Need It - Part 1",
+    "questId": "64f731ab83cfca080a361e42",
+    "keys": [
+      {
+        "id": "64ccc246ff54fb38131acf29",
+        "name": "X-ray room key"
+      }
+    ]
+  },
+  {
+    "quest": "Pharmacist",
+    "questId": "5969f9e986f7741dde183a50",
+    "keys": [
+      {
+        "id": "59387a4986f77401cc236e62",
+        "name": "Dorm room 114 key"
+      }
+    ]
+  },
+  {
+    "quest": "Properties All Around",
+    "questId": "6573397ef3f8344c4575cd87",
+    "keys": [
+      {
+        "id": "6582dc5740562727a654ebb1",
+        "name": "Real estate agency office room key"
+      }
+    ]
+  },
+  {
+    "quest": "Provocation",
+    "questId": "63966ff54c3ef01b6f3ffad8",
+    "keys": [
+      {
+        "id": "5e42c81886f7742a01529f57",
+        "name": "Object #11SR keycard"
+      }
+    ]
+  },
+  {
+    "quest": "Revision - Reserve",
+    "questId": "6086c852c945025d41566124",
+    "keys": [
+      {
+        "id": "5d9f1fa686f774726974a992",
+        "name": "RB-ST key"
+      }
+    ]
+  },
+  {
+    "quest": "Saving the Mole",
+    "questId": "657315e4a6af4ab4b50f3459",
+    "keys": [
+      {
+        "id": "658199aa38c79576a2569e13",
+        "name": "TerraGroup science office key"
+      }
+    ]
+  },
+  {
+    "quest": "Shaking Up the Teller",
+    "questId": "5967725e86f774601a446662",
+    "keys": [
+      {
+        "id": "5938504186f7740991483f30",
+        "name": "Dorm room 203 key"
+      },
+      {
+        "id": "5780cf942459777df90dcb72",
+        "name": "Dorm room 214 key"
+      }
+    ]
+  },
+  {
+    "quest": "Spa Tour - Part 4",
+    "questId": "5a03296886f774569778596a",
+    "keys": [
+      {
+        "id": "5a13ef0686f7746e5a411744",
+        "name": "Health Resort west wing room 219 key"
+      },
+      {
+        "id": "5a0ee34586f774023b6ee092",
+        "name": "Health Resort west wing room 220 key"
+      }
+    ]
+  },
+  {
+    "quest": "Spa Tour - Part 5",
+    "questId": "5a0449d586f77474e66227b7",
+    "keys": [
+      {
+        "id": "5a0448bc86f774736f14efa8",
+        "name": "Key to the closed premises of the Health Resort"
+      }
+    ]
+  },
+  {
+    "quest": "Spotter",
+    "questId": "6396700fea19ac7ed845db32",
+    "keys": [
+      {
+        "id": "63a39e1d234195315d4020bd",
+        "name": "Primorsky 46-48 skybridge key"
+      }
+    ]
+  },
+  {
+    "quest": "Supervisor",
+    "questId": "5ae449d986f774453a54a7e1",
+    "keys": [
+      {
+        "id": "5ad7247386f7747487619dc3",
+        "name": "Goshan cash register key"
+      }
+    ]
+  },
+  {
+    "quest": "Surplus Goods",
+    "questId": "6089732b59b92115597ad789",
+    "keys": [
+      {
+        "id": "5d9f1fa686f774726974a992",
+        "name": "RB-ST key"
+      }
+    ]
+  },
+  {
+    "quest": "Surveillance",
+    "questId": "639135e8c115f907b14700aa",
+    "keys": [
+      {
+        "id": "63a39c7964283b5e9c56b280",
+        "name": "Concordia security room key"
+      }
+    ]
+  },
+  {
+    "quest": "TerraGroup Employee",
+    "questId": "5edac63b930f5454f51e128b",
+    "keys": [
+      {
+        "id": "5efde6b4f5448336730dbd61",
+        "name": "Keycard with a blue marking"
+      }
+    ]
+  },
+  {
+    "quest": "The Cult - Part 2",
+    "questId": "5a27ba1c86f77461ea5a3c56",
+    "keys": [
+      {
+        "id": "5780cf7f2459777de4559322",
+        "name": "Dorm room 314 marked key"
+      }
+    ]
+  },
+  {
+    "quest": "The Door",
+    "questId": "64ee9df4496db64f9b7a4432",
+    "keys": [
+      {
+        "id": "64d4b23dc1b37504b41ac2b6",
+        "name": "Rusted bloody key"
+      }
+    ]
+  },
+  {
+    "quest": "The Extortionist",
+    "questId": "596b43fb86f77457ca186186",
+    "keys": [
+      {
+        "id": "593962ca86f774068014d9af",
+        "name": "Unknown key"
+      }
+    ]
+  },
+  {
+    "quest": "The Huntsman Path - Woods Keeper",
+    "questId": "5d25e2ee86f77443e35162ea",
+    "keys": [
+      {
+        "id": "5d08d21286f774736e7c94c3",
+        "name": "Shturman's stash key"
+      }
+    ]
+  },
+  {
+    "quest": "Top Secret",
+    "questId": "626bd75d5bef5d7d590bd415",
+    "keys": [
+      {
+        "id": "62987c658081af308d7558c6",
+        "name": "Radar station commandant room key"
+      }
+    ]
+  },
+  {
+    "quest": "Trust Regain",
+    "questId": "59c9392986f7742f6923add2",
+    "keys": [
+      {
+        "id": "593aa4be86f77457f56379f8",
+        "name": "Dorm room 303 key"
+      },
+      {
+        "id": "5913915886f774123603c392",
+        "name": "Military checkpoint key"
+      },
+      {
+        "id": "591afe0186f77431bd616a11",
+        "name": "ZB-014 key"
+      }
+    ]
+  },
+  {
+    "quest": "Vitamins - Part 1",
+    "questId": "5b478eca86f7744642012254",
+    "keys": [
+      {
+        "id": "5ad5db3786f7743568421cce",
+        "name": "EMERCOM medical unit key"
+      },
+      {
+        "id": "5a0dc95c86f77452440fc675",
+        "name": "Health Resort west wing office room 112 key"
+      }
+    ]
+  },
+  {
+    "quest": "Watching You",
+    "questId": "639136fa9444fb141f4e6eee",
+    "keys": [
+      {
+        "id": "63a39f08cd6db0635c197600",
+        "name": "Pinewood hotel room 215 key"
+      }
+    ]
+  },
+  {
+    "quest": "Wet Job - Part 5",
+    "questId": "5a27bc6986f7741c7358402b",
+    "keys": [
+      {
+        "id": "5a0eee1486f77402aa773226",
+        "name": "Health Resort east wing room 328 key"
+      },
+      {
+        "id": "5a0ea79b86f7741d4a35298e",
+        "name": "Health Resort universal utility room key"
+      }
+    ]
+  },
+  {
+    "quest": "Your Car Needs a Service",
+    "questId": "639135534b15ca31f76bc317",
+    "keys": [
+      {
+        "id": "63a397d3af870e651d58e65b",
+        "name": "Car dealership closed section key"
+      },
+      {
+        "id": "63a399193901f439517cafb6",
+        "name": "Car dealership director's office room key"
+      }
+    ]
+  }
+]
