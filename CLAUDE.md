@@ -39,15 +39,26 @@ One file (`QuestKeyInfoHook.cs`) plus two shipped data files:
 - **`QuestKeyInfoHook.cs`** — `[Injectable(TypePriority = OnLoadOrder.PostLoad + 1)] : IOnLoad`, the exact
   pattern from `server-mod-examples/14AfterDBLoadHook`, reused directly from NoMoreKillZonesHook.cs's
   structure. `OnLoadAsync` reads `config/config.json` (`headerText`, default `"Required Keys:"`) and
-  `config/quest-keys.json` (61 entries, see below), then for each entry looks up `"<questId> description"` in
-  `LocaleService.GetLocaleDb("en")` and appends `\n\n{headerText}\n- Key 1\n- Key 2\n...` to whatever text is
-  already there. **Append, not replace** — the user's explicit instruction — so the original quest lore/flavor
-  text is always preserved in full, with the key list added as a distinct trailing section.
+  `config/quest-keys.json` (61 entries, see below), then for each entry does a one-off read of
+  `"<questId> description"` from `LocaleService.GetLocaleDb("en")` (a fresh, correctly-deserialized snapshot of
+  the *original* text — fine to read once) to compute `\n\n{headerText}\n- Key 1\n- Key 2\n...` appended to it.
+  **Append, not replace** — the user's explicit instruction — so the original quest lore/flavor text is always
+  preserved in full, with the key list added as a distinct trailing section.
   - Confirmed via direct inspection of the live `quests.json`/`en.json` that `Quest.Description` is itself just
     a locale key (literally `"<questId> description"`), matching the same key-based pattern already established
-    for condition text in NoMoreKillZones — same `LocaleService.GetLocaleDb` API, same reasoning for using it
-    over `LocaleTable.Global` (that property's own doc comment warns it's lazy-loaded and direct writes to it
-    won't persist).
+    for condition text in NoMoreKillZones.
+  - **Persistence goes through `LocaleTable.Global["en"].AddTransformer`, not a direct write into
+    `GetLocaleDb()`'s returned dictionary — this was a real bug, found and fixed 2026-08-26.** The original
+    version wrote straight into the dictionary `GetLocaleDb()` returned; that dictionary is discarded and
+    freshly rebuilt on every single call (`LazyLoad<T>.Value` re-deserializes from scratch every access, no
+    memoization — confirmed by reading `LazyLoad.cs`/`LocaleTable.cs` in `SPTarkov.Server.Core`), so the write
+    was silently lost the instant `OnLoadAsync` returned, regardless of whether the quest had been accepted —
+    confirmed in-game on a **brand new profile**: freshly-encountered quests (Background Check, Provide
+    Viewership) showed no appended text either. Fix: build a `Dictionary<questDescriptionKey, finalText>` for
+    all entries, then register **one** transformer on `localeTable.Global["en"]` that applies every override on
+    each fresh deserialize — the same pattern the server's own `CustomQuestService.AddQuestLocales` uses. See
+    NoMoreKillZones' own CLAUDE.md "Known gaps" for the full investigation trail (same bug, found via that
+    mod's parallel symptom first).
   - Logs a warning (not a hard failure) for any quest ID whose description key isn't found — meaning a game/SPT
     update changed that quest's ID, and this mod's data needs regenerating, not that the mod should crash.
   - No `templateTable` (quest database) injection needed at all — unlike NoMoreKillZones, this mod only ever
@@ -110,9 +121,11 @@ One file (`QuestKeyInfoHook.cs`) plus two shipped data files:
 
 ## Known gaps
 
-- **Not yet deployed/tested in a live raid.** The mod builds clean and the locale-write mechanism is the exact
-  same one already confirmed correct (via real server logs) in NoMoreKillZones, but this specific mod hasn't
-  been installed and read in-game yet.
+- **Deployed to the live server, 2026-08-26, after fixing a real locale-persistence bug** (see the
+  `LocaleTable.AddTransformer` note above) — the original `GetLocaleDb()`-direct-write version was installed
+  and tested first, and silently didn't work (confirmed on a fresh profile: Background Check and Provide
+  Viewership both showed no appended text despite correct source data). Fixed version is built and copied to
+  `user\mods\QuestKeyInfo\`; not yet re-confirmed in-game after the fix.
 - **English-only.** Same reasoning as NoMoreKillZones: only one real, verified source language, no attempt to
   guess translations for the other 15+ languages this server ships.
 - **No per-objective granularity.** If a quest has multiple stages/objectives and a key is only needed for one

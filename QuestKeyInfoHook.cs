@@ -58,6 +58,7 @@ public record QuestKeyEntry
 [Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
 public class QuestKeyInfoHook(
     LocaleService localeService,
+    LocaleTable localeTable,
     ModHelper modHelper,
     FileUtil fileUtil,
     JsonUtil jsonUtil,
@@ -70,8 +71,17 @@ public class QuestKeyInfoHook(
         var config = LoadConfig(modFolder);
         var entries = LoadQuestKeyEntries(modFolder);
 
+        // A one-off read via LocaleService is fine here - it's a fresh, correctly-deserialized snapshot
+        // of the ORIGINAL (unmodified) description text, used only to compute what the appended text
+        // should look like. The actual persistence has to go through LocaleTable.Global["en"]'s
+        // AddTransformer, not a write into this returned dictionary - LocaleService.GetLocaleDb() hands
+        // back a brand-new dictionary on every call (LazyLoad<T>.Value re-deserializes from scratch each
+        // access, confirmed by reading LazyLoad.cs), so mutating it directly is silently discarded the
+        // instant this method returns. AddTransformer registers a function that re-runs against every
+        // fresh deserialize, which is the actual persistence mechanism - same pattern the server's own
+        // CustomQuestService.AddQuestLocales uses for exactly this purpose.
         var localeDb = localeService.GetLocaleDb("en");
-        var appliedCount = 0;
+        var textOverrides = new Dictionary<string, string>();
 
         foreach (var entry in entries)
         {
@@ -85,11 +95,32 @@ public class QuestKeyInfoHook(
             }
 
             var keyLines = string.Join('\n', entry.Keys.Select(k => $"- {k.Name}"));
-            localeDb[descriptionKey] = $"{currentDescription}\n\n{config.HeaderText}\n{keyLines}";
-            appliedCount++;
+            textOverrides[descriptionKey] = $"{currentDescription}\n\n{config.HeaderText}\n{keyLines}";
         }
 
-        logger.Info($"QuestKeyInfo: appended required-key info to {appliedCount}/{entries.Count} quest descriptions.");
+        if (localeTable.Global.TryGetValue("en", out var lazyLocale))
+        {
+            lazyLocale.AddTransformer(freshLocaleData =>
+            {
+                if (freshLocaleData is null)
+                {
+                    return null;
+                }
+
+                foreach (var (key, text) in textOverrides)
+                {
+                    freshLocaleData[key] = text;
+                }
+
+                return freshLocaleData;
+            });
+        }
+        else
+        {
+            logger.Warning("QuestKeyInfo: no 'en' locale found in LocaleTable.Global - text changes will not apply.");
+        }
+
+        logger.Info($"QuestKeyInfo: appended required-key info to {textOverrides.Count}/{entries.Count} quest descriptions.");
 
         return Task.CompletedTask;
     }
